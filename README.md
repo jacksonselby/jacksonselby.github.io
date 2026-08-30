@@ -81,3 +81,6 @@ A few smaller projects and assignments from throughout my time in college meant 
 Due to the proprietary nature of the project, technical data and imagery cannot be included
   </em>
 </p>
+
+## Personal Interests 
+  In my free time I love participating in athletic activities and other creative engagements. Besides general strength training, I often play golf with friends, lowering my handicap to 4.7 at one point this summer. I also have been a part of various athletic organizations at school including a stint as a co-captain of club boxing, and co-social-chair of club squash. I also have been teaching myself guitar for the past few years, and took lessons in classcial piano. Frederick Chopin and Jim Croce. 
