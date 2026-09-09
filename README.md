@@ -26,6 +26,8 @@ Hello. My name is Jackson Selby and I am a senior at Harvard University pursuing
 
 ## Projects
 
+### ES227 Medical Device Design
+
 <a href="Projects/ES227 Portfolio Page.pdf" target="_blank">ES227 Medical Device Design Project</a>
 
 <a href="Projects/ES 227 Final Paper.pdf" target="_blank">ES227 Final Paper</a>
@@ -36,16 +38,19 @@ Graduate design class in which students were tasked to research, design, and fab
 
 <img src="Images/ES227_Cover.jpeg" width="500">
 
+### ES220 Fluid Dynamics Across Scales
+
 <a href="Projects/ES220.pdf" target="_blank">ES220 Fluid Dynamics Across Scales Project</a>
 
 <a href="Projects/ES220_Final_Project_Report__Copy_ (1).pdf" target="_blank">ES220 Final Paper</a>
 
 <a href="Projects/ES220_FinalPres .pdf" target="_blank">ES220 Presentation</a>
 
-
 Graduate fluids class culminating in a final project and presentation. Project topics were pitched to professor and intended for students to explore a particular aspect of fluid mechanics more deeply and teach the rest of the class about what they had learned.
 
 <img src="Images/Es220_flight_2.gif" width="500">
+
+### Harvard Undergraduate Robotics Club
 
 <a href="Projects/Robotics Club Portfolio.pdf" target="_blank"> Harvard Undergraduate Robotics Club</a>
 
