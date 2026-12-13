@@ -52,7 +52,7 @@ Graduate fluids class culminating in a final project and presentation. Project t
 
 ### ES100 Senior Capstone 
 
-<a href="Projects/ES220.pdf" target="_blank">ES220 Fluid Dynamics Across Scales Project</a>
+<a href="Images/Project Water.pdf" target="_blank">ES100 Fall Semester Design Review Presentation</a>
 
 Senior capstone project building a potable water heating and dispensing system for use in microgravity environments by astronauts aboard multi-year-long Artemis missions. Members researched, designed, built, tested, integrated, and iterated prototypes towards a final product, while consulting with industry partners. Semester and a half long project will culminate in a final presentation and demo. 
 
