@@ -34,7 +34,7 @@ Hello. My name is Jackson Selby and I am a senior at Harvard University pursuing
 
 <a href="Projects/ES227 Final Presentation.pdf" target="_blank">ES227 Presentation</a>
 
-Graduate design class in which students were tasked to research, design, and fabricate a novel medical device. Semester long project culminated in a live demo design fair and a presentation for professors, providers, patients, etc. 
+Graduate design class in which students were tasked to research, design, and fabricate a novel medical device with input from real patients and providers . Semester long project culminated in a live demo design fair and a presentation for professors, providers, patients, etc. 
 
 <img src="Images/ES227_Cover.jpeg" width="500">
 
@@ -46,7 +46,15 @@ Graduate design class in which students were tasked to research, design, and fab
 
 <a href="Projects/ES220_FinalPres .pdf" target="_blank">ES220 Presentation</a>
 
-Graduate fluids class culminating in a final project and presentation. Project topics were pitched to professor and intended for students to explore a particular aspect of fluid mechanics more deeply and teach the rest of the class about what they had learned.
+Graduate fluids class culminating in a final project and presentation. Project topics were pitched to the professor and intended for students to explore a particular aspect of fluid mechanics more deeply and teach the rest of the class about what they had learned.
+
+<img src="Images/Es220_flight_2.gif" width="500">
+
+### ES100 Senior Capstone 
+
+<a href="Projects/ES220.pdf" target="_blank">ES220 Fluid Dynamics Across Scales Project</a>
+
+Senior capstone project building a potable water heating and dispensing system for use in microgravity environments by astronauts aboard multi-year-long Artemis missions. Members researched, designed, built, tested, integrated, and iterated prototypes towards a final product, while consulting with industry partners. Semester and a half long project will culminate in a final presentation and demo. 
 
 <img src="Images/Es220_flight_2.gif" width="500">
 
@@ -58,7 +66,7 @@ One of the first few members of the Harvard Undergraduate Robotics Club (HURC), 
 
 <img src="Images/HURC.jpeg" width="500">
 
-### Early Projects 
+### Earlier Projects 
 
 <img src="Images/IMG_0772.jpeg" width="300">
 
