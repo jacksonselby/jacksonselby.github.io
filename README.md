@@ -48,7 +48,7 @@ Graduate design class in which students were tasked to research, design, and fab
 
 Graduate fluids class culminating in a final project and presentation. Project topics were pitched to the professor and intended for students to explore a particular aspect of fluid mechanics more deeply and teach the rest of the class about what they had learned.
 
-<img src="Images/IMG_3747.jpeg" width="800">
+<img src="Images/Es220_flight_2.gif" width="500">
 
 ### ES100 Senior Capstone 
 
@@ -56,7 +56,7 @@ Graduate fluids class culminating in a final project and presentation. Project t
 
 Senior capstone project building a potable water heating and dispensing system for use in microgravity environments by astronauts aboard multi-year-long Artemis missions. Members researched, designed, built, tested, integrated, and iterated prototypes towards a final product, while consulting with industry partners. Semester and a half long project will culminate in a final presentation and demo. 
 
-<img src="Images/Es220_flight_2.gif" width="500">
+<img src="Images/IMG_3747.jpeg" width="700">
 
 ### Harvard Undergraduate Robotics Club
 
