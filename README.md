@@ -48,7 +48,7 @@ Graduate design class in which students were tasked to research, design, and fab
 
 Graduate fluids class culminating in a final project and presentation. Project topics were pitched to the professor and intended for students to explore a particular aspect of fluid mechanics more deeply and teach the rest of the class about what they had learned.
 
-<img src="Images/Es220_flight_2.gif" width="500">
+<img src="Images/IMG_3747.jpeg" width="800">
 
 ### ES100 Senior Capstone 
 
@@ -68,7 +68,7 @@ One of the first few members of the Harvard Undergraduate Robotics Club (HURC), 
 
 ### Earlier Projects 
 
-<img src="Images/IMG_3747.jpeg" width="300">
+<img src="Images/IMG_0772.jpeg" width="300">
 
 <a href="Projects/Carpentry Portfolio.pdf" target="_blank"> Covid Chicken Coop Project </a>
 
