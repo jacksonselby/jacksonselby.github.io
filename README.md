@@ -68,7 +68,7 @@ One of the first few members of the Harvard Undergraduate Robotics Club (HURC), 
 
 ### Earlier Projects 
 
-<img src="Images/IMG_0772.jpeg" width="300">
+<img src="Images/IMG_3747.jpeg" width="300">
 
 <a href="Projects/Carpentry Portfolio.pdf" target="_blank"> Covid Chicken Coop Project </a>
 
